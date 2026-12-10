@@ -1,0 +1,47 @@
+# ---- Keil MDK 构建产物 ----
+Objects/
+Listings/
+DebugConfig/
+*.uvguix*
+*.uvoptx
+*.bak
+*.dep
+*.crf
+*.d
+*.o
+*.obj
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.sct
+*.lnp
+*.iex
+*.htm
+*.plg
+*.rpt
+*.tra
+*.ddk
+*.edk
+*.omf
+*.mpf
+*.mpj
+*.tmp
+*.__i
+JLinkLog.txt
+
+# ---- IDE / 编辑器本地文件 ----
+.vscode/
+.idea/
+*.code-workspace
+
+# ---- 日志与锁 ----
+*.log
+*.lock
+
+# ---- 操作系统 ----
+.DS_Store
+Thumbs.db
+desktop.ini
