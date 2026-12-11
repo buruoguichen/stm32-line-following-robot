@@ -67,7 +67,6 @@
 │   └── images/            # 图片目录（待补充）
 ├── Project.uvprojx        # Keil MDK 工程文件
 ├── keilkill.bat           # 清理 Keil 构建中间文件
-├── requirements.txt       # 工具链版本说明（无 pip 依赖）
 ├── CHANGELOG.md
 ├── LICENSE
 └── .gitignore
@@ -83,7 +82,7 @@
 - **STM32F10x 标准外设库** V3.5.0（已随仓库提供）
 - 工程宏定义：`USE_STDPERIPH_DRIVER`
 
-本工程无 Python 或其他包管理器依赖，`requirements.txt` 仅记录工具链版本。详细安装与构建步骤见 [docs/BUILD.md](docs/BUILD.md)。
+本工程无 Python 或其他包管理器依赖。详细安装与构建步骤见 [docs/BUILD.md](docs/BUILD.md)。
 
 ## 快速开始
 

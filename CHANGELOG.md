@@ -4,6 +4,12 @@
 
 格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## [Unreleased]
+
+### Removed
+
+- 移除 `requirements.txt`：本工程为 Keil 嵌入式 C 项目，无 Python 依赖，工具链版本统一记录在 `docs/BUILD.md`。
+
 ## [1.0.0] - 2026-12-10
 
 ### Added
